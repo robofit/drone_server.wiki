@@ -29,7 +29,7 @@ Connect to the server from the drone control app using websocket. See the exampl
   }
   ```
   
-  where `client_id` is an auto-generated unique 8-digit hex string and `rtmp_url` is the assigned URL of the RTMP stream the server has opened for the drone.
+  where `client_id` is an auto-generated unique 8-digit hex string, which the drone needs to use as its unique ID in the following communication, and `rtmp_url` is the assigned URL of the RTMP stream the server has opened for the drone.
 
 # Data broadcast
 After the handshake, the drone can start broadcasting its flight data. The JSON message is expected to have the following structure:
