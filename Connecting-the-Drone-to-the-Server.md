@@ -64,5 +64,6 @@ After the handshake, the drone can start broadcasting its flight data. The JSON 
       "TimeStamp":"2023-04-05T14:45:06.843+02:00"
    }
 }
+```
 
-where the `ClientID` needs to be the same ID assigned in the handshake phase. Mandatory data are `Altitude, GPS, and AircraftOrientation`
+where the `ClientID` needs to be the same ID assigned in the handshake phase. To visualize the drone in the DroCo client, the mandatory data are `Altitude`, `GPS`, and `AircraftOrientation`.
