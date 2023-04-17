@@ -23,7 +23,7 @@ Connect to the server from the drone control app using websocket. See the exampl
   {
      "type":"hello_resp",
      "data":{
-        "ClientID":"41f28cb6",
+        "client_id":"41f28cb6",
         "rtmp_url":""
      }
   }
@@ -38,32 +38,32 @@ After the handshake, the drone can start broadcasting its flight data. The JSON 
 {
    "type":"data_broadcast",
    "data":{
-      "ClientID":"41f28cb6",
-      "Altitude":234.6,
-      "GPS":{
-         "Latitude":49.24031521243185,
-         "Longitude":16.613207555321484
+      "client_id":"41f28cb6",
+      "altitude":234.6,
+      "gps":{
+         "latitude":49.24031521243185,
+         "longitude":16.613207555321484
       },
-      "AircraftOrientation":{
-         "Pitch":-4.0,
-         "Roll":-1.2,
-         "Yaw":81.2,
-         "Compass":81.2
+      "aircraft_orientation":{
+         "pitch":-4.0,
+         "roll":-1.2,
+         "yaw":81.2,
+         "compass":81.2
       },
-      "AircraftVelocity":{
-         "VelocityX":0.1,
-         "VelocityY":1.0,
-         "VelocityZ":0.1
+      "aircraft_velocity":{
+         "velocity_x":0.1,
+         "velocity_y":1.0,
+         "velocity_z":0.1
       },
-      "GimbalOrientation":{
-         "Pitch":0.0,
-         "Roll":0.0,
-         "Yaw":81.1,
-         "YawRelative":0.0
+      "gimbal_orientation":{
+         "pitch":0.0,
+         "roll":0.0,
+         "yaw":81.1,
+         "yaw_relative":0.0
       },
-      "TimeStamp":"2023-04-05T14:45:06.843+02:00"
+      "time_stamp":"2023-04-05T14:45:06.843+02:00"
    }
 }
 ```
 
-where the `ClientID` needs to be the same ID assigned in the handshake phase. To visualize the drone in the DroCo client, the mandatory data are `Altitude`, `GPS`, and `AircraftOrientation`.
+where the `client_id` needs to be the same ID assigned in the handshake phase. To visualize the drone in the DroCo client, the mandatory data are `altitude`, `gps`, and `aircraft_orientation`.
