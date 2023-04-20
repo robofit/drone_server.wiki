@@ -1,5 +1,5 @@
 # Connecting the drone
-Connect to the server from the drone control app using websocket. See the example of a simple Python [client script](https://github.com/robofit/drone_server/blob/master/example_client.py). 
+Connect to the server from the drone control app using websocket. See the example of a simple Python [client script](https://github.com/robofit/drone_server/blob/master/example_client.py). The script reads a text file containing pre-recorded flight data (see the [example file](https://github.com/robofit/drone_server/blob/master/sample_flight.txt)) and sends the data to the server. The procedure is to handshake with the server, where the server assigns a unique ID, which needs to be used in the following communication.
 
 # Handshake
 * Send a JSON message with the following structure:
