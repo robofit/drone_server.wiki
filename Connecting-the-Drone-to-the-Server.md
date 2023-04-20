@@ -1,5 +1,5 @@
 # Connecting the drone
-Connect to the server from the drone control app using websocket. See the example of DJI Android streaming app or sample Python client script.
+Connect to the server from the drone control app using websocket. See the example of a simple Python [client script](https://github.com/robofit/drone_server/blob/master/example_client.py). 
 
 # Handshake
 * Send a JSON message with the following structure:
