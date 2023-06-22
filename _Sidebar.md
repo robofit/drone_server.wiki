@@ -11,7 +11,6 @@
 * [Connecting the client](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#connecting-the-client)
 * [Handshake](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#handshake)
 * [Drone list request](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#drone-list-request)
-* [Video stream request](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#video-stream-request)
-* [Data broadcast](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#data-broadcast)
 * [Flight data save request](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#flight-data-save-request)
 * [Video stream save request](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#video-stream-save-request)
+* [Vehicle detection](https://github.com/robofit/drone_server/wiki/Connecting-Visualization-Client-to-the-Server#vehicle-detection)
