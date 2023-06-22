@@ -184,4 +184,4 @@ Client, which requested server to detect vehicles, periodically receives vehicle
     }
   }
   ```
-  where the `client_id` specifies drone stream and `rects` are results of detection in form of rectangles.
+  where the `client_id` specifies drone stream and `rects` are results of detection in form of rectangles. Coordinates `x` and `y` are top left corner of rectangle. Values `w` and `h` are width and height of the rectangle.
