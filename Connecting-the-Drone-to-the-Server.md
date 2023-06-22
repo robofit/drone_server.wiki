@@ -24,12 +24,18 @@ Connect to the server from the drone control app using websocket. See the exampl
      "type":"hello_resp",
      "data":{
         "client_id":"41f28cb6",
-        "rtmp_url":""
+        "rtmp_port":1935
      }
   }
   ```
   
-  where `client_id` is an auto-generated unique 8-digit hex string, which the drone needs to use as its unique ID in the following communication, and `rtmp_url` is the assigned URL of the RTMP stream the server has opened for the drone.
+  where `client_id` is an auto-generated unique 8-digit hex string, which the drone needs to use as its unique ID in the following communication, and `rtmp_port` is port to RTMP server. Drone should use RTMP URI address in following format for streaming media:
+
+    ```
+    rtmp://<host>[:<port>]/live/<client_id>
+    ```
+
+    where `host` is hostname or address of server. RTMP server `port` and `client_id` are received from hello response message.
 
 # Data broadcast
 After the handshake, the drone can start broadcasting its flight data. The JSON message is expected to have the following structure:
@@ -61,7 +67,7 @@ After the handshake, the drone can start broadcasting its flight data. The JSON 
          "yaw":81.1,
          "yaw_relative":0.0
       },
-      "timestamp":"2023-04-05T14:45:06.843+02:00"
+      "timestamp":"2023-04-05 14:45:06.843"
    }
 }
 ```
