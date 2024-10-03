@@ -67,7 +67,8 @@ After the handshake, the drone can start broadcasting its flight data. The JSON 
          "yaw":81.1,
          "yaw_relative":0.0
       },
-      "timestamp":"2023-04-05 14:45:06.843"
+      "timestamp":"2023-04-05 14:45:06.843",
+      "frame":"$jpeg_string_encoded_to_base64"
    }
 }
 ```
